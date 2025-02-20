@@ -1,2 +1,1 @@
-Du, tonto quien lo lea
-
+Du
